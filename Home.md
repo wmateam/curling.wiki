@@ -5,3 +5,4 @@ Welcome to the [Curling](https://packagist.org/packages/wmateam/curling) wiki!
 * [PUT request](https://github.com/wmateam/curling/wiki/Put)
 * [Delete request](https://github.com/wmateam/curling/wiki/Delete)
 * [Response object](https://github.com/wmateam/curling/wiki/Response)
+* [Extra](https://github.com/wmateam/curling/wiki/Extra)
