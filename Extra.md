@@ -6,9 +6,14 @@ $url = 'https://httpbin.org/get';
      /**
      * Set header params
      * Set query string
+     * authorization
      */
 $curl = new curling\CurlRequest($url);
 $response = $curl->get();// $response is instance of CurlResponse  (src/CurlResponse.php)
+```
+### Authorization
+```php
+$curl->setAuthentication($username, $password)
 ```
 ### Set query string _(url/?key=value)_:
 ```php
