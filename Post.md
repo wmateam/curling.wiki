@@ -6,11 +6,18 @@ $url = 'https://httpbin.org/post';
 
 $curl = new curling\CurlRequest($url);
 ```
-### Fetch response:
+### Post as `X_WWW_FROM_URLENCODED` and Fetch response:
 ```php
 $params = ['foo' => 'bar', 'baz' => 'boom', 'cow' => 'milk'];
 $response = $curl->post($params);
 ```
+
+### Post Raw data and Fetch response:
+```php
+$jsonParams = '{"array":[{"cow":"milk"}],"baz":"boom","foo":"bar"}';
+$response = $curl->post($jsonParams, CurlRequest::RAW_DATA);
+```
+
 --------
 ## For example
 ```php
