@@ -12,7 +12,7 @@ install with composer:
 composer require wmateam/curling
 ```
 
-or add special version to ``composer.json`` file:
+or add special version to `"require"` key of `composer.json` file:
 ```
 "wmateam/curling": "VERSION",
 ```
