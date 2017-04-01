@@ -3,7 +3,10 @@ for example, use simple get request:
 use wmateam\curling;
 
 $url = 'https://httpbin.org/get';
-
+     /**
+     * Set header params
+     * Set query string
+     */
 $curl = new curling\CurlRequest($url);
 $response = $curl->get();// $response is instance of CurlResponse  (src/CurlResponse.php)
 ```
