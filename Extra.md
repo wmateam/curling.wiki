@@ -12,7 +12,7 @@ $url = 'https://httpbin.org/get';
 $curl = new curling\CurlRequest($url);
 $response = $curl->get();// $response is instance of CurlResponse  (src/CurlResponse.php)
 ```
-### Set Prox
+### Set Proxy
 ```php
 $curl->setProxy($proxy, $username, $password);
 ```
